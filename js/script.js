@@ -122,7 +122,7 @@ function viewHome(scrollToHow) {
         </div>
       </div>
       <div class="hero-art">
-        <img src="hero.svg" alt="ملعب كرة قدم">
+        <img src="assets/hero.svg" alt="ملعب كرة قدم">
         <div class="hero-stat">
           <div class="num">⚡</div>
           <div class="lbl">تأكيد فوري<br>بكود حجز</div>

@@ -24,6 +24,18 @@ An Arabic, right-to-left web app concept for finding and booking football pitche
 - `localStorage` for bookings, `sessionStorage` for the owner demo mode
 - Cairo font (Google Fonts)
 
+## Project Structure
+
+```
+index.html
+css/style.css
+js/script.js        app logic and views
+js/data.js          demo pitches and bookings seed data
+assets/             favicon, hero and pitch illustrations
+docs/screenshot.png
+```
+
+
 ## Run Locally
 
 ```bash
@@ -35,5 +47,5 @@ Open `index.html` in a browser, or serve the folder with any static server.
 
 ## Notes
 
-- Demo data lives in `data.js`; every name, price and location is made up to illustrate the idea.
+- Demo data lives in `js/data.js`; every name, price and location is made up to illustrate the idea.
 - The owner dashboard login button is a display-only demo mode, not real authentication.
